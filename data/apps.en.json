@@ -2,8 +2,43 @@
   {
     "key": "vc",
     "title": "Verifiable Credentials",
-    "desc": "Issue and verify credentials via QR code.",
+    "desc": "Issue, store, share, and verify credentials via QR in seconds.",
     "url": "https://vc.vetuonglai.com",
-    "status": "coming"
+    "status": "live"
+  },
+  {
+    "key": "edu",
+    "title": "Future Education",
+    "desc": "Micro-credentials, skills, and lifelong learning journeys.",
+    "url": "https://edu.vetuonglai.com",
+    "status": "preview"
+  },
+  {
+    "key": "life",
+    "title": "Future Life",
+    "desc": "Essentials for steady living, fast learning, and durable work.",
+    "url": "https://life.vetuonglai.com",
+    "status": "planned"
+  },
+  {
+    "key": "green",
+    "title": "Green Credentials",
+    "desc": "Transparent green action and verifiable impact records.",
+    "url": "https://green.vetuonglai.com",
+    "status": "live"
+  },
+  {
+    "key": "finance",
+    "title": "Finance Basics",
+    "desc": "Money discipline, risk filters, and long-term clarity.",
+    "url": "https://finance.vetuonglai.com",
+    "status": "live"
+  },
+  {
+    "key": "invest",
+    "title": "Calm Investing",
+    "desc": "Risk-first investing principles without FOMO claims.",
+    "url": "https://invest.vetuonglai.com",
+    "status": "planned"
   }
 ]

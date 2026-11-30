@@ -1,6 +1,6 @@
 [
   {
-    "key": "live",
+    "key": "vc",
     "title": "Chứng Chỉ Số & Xác Minh",
     "desc": "Cấp, lưu, chia sẻ, quét QR để xác minh trong vài giây.",
     "url": "https://vc.vetuonglai.com",
@@ -11,14 +11,14 @@
     "title": "Giáo Dục Tương Lai",
     "desc": "Micro-credentials, kỹ năng và hành trình học suốt đời.",
     "url": "https://edu.vetuonglai.com",
-    "status": "live"
+    "status": "preview"
   },
   {
     "key": "life",
     "title": "Đời Sống Tương Lai",
     "desc": "Những điều thiết yếu để sống vững, học nhanh, làm bền.",
     "url": "https://life.vetuonglai.com",
-    "status": "live"
+    "status": "planned"
   },
   {
     "key": "green",
@@ -39,6 +39,6 @@
     "title": "Đầu Tư Tỉnh Táo",
     "desc": "Khung tư duy đầu tư dài hạn, nguyên tắc và cảnh báo rủi ro.",
     "url": "https://invest.vetuonglai.com",
-    "status": "live"
+    "status": "planned"
   }
 ]
